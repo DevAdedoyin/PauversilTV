@@ -33,6 +33,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
+import com.pauversildo.pauversiltv.navigation.MovieScreens
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -75,7 +76,8 @@ fun MainContent(
         LazyColumn {
             items(items = movieList) {
                 MovieRow(it) { movie ->
-                    Log.d("TAG", "MainContent: $movie")
+                    navController.navigate(MovieScreens.DetailsScreen.name)
+//                    Log.d("TAG", "MainContent: $movie")
                 }
             }
         }
