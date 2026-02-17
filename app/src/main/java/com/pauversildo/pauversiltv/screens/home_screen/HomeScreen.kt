@@ -76,7 +76,7 @@ fun MainContent(
         LazyColumn {
             items(items = movieList) {
                 MovieRow(it) { movie ->
-                    navController.navigate(MovieScreens.DetailsScreen.name)
+                    navController.navigate(MovieScreens.DetailsScreen.name + "/$movie")
 //                    Log.d("TAG", "MainContent: $movie")
                 }
             }
