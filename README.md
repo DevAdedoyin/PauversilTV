@@ -41,6 +41,7 @@ Displays,
 - Android Studio
 
 ## Project Structure
+```
 com.pauversildo.pauversiltv
 │
 ├── ui/
@@ -51,6 +52,7 @@ com.pauversildo.pauversiltv
 ├── model/
 │
 └── MainActivity.kt
+```
 
 ## Getting Started
 ### Prerequisites
